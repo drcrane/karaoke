@@ -1,0 +1,10 @@
+*
+!*.*
+!*/
+*.png
+*.mp4
+x264_stats.log
+build/
+.cache/
+*.o
+
